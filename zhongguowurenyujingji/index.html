@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国无人预警机_空中预警无人机_无人预警侦察机</title>
+<meta name="description" content="中国无人预警机聚焦空中预警无人机技术，介绍无人预警侦察机型号、雷达载荷、任务系统与民用应用场景，解读无人预警机发展现状与未来趋势。">
+<meta name="keywords" content="中国无人预警机,空中预警无人机,无人预警侦察机,预警无人机,无人机预警系统">
+<meta property="og:title" content="中国无人预警机_空中预警无人机_无人预警侦察机">
+<meta property="og:description" content="从平台设计到雷达载荷，全面了解中国无人预警机的技术路径、典型任务与产业生态。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.uav-aew.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "中国无人预警机",
+      "url": "https://www.uav-aew.cn/",
+      "description": "中国无人预警机技术资讯与产业观察平台，关注空中预警无人机、无人预警侦察机及其载荷系统。",
+      "areaServed": "CN",
+      "sameAs": ["https://www.uav-aew.cn/about"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "中国无人预警机",
+      "url": "https://www.uav-aew.cn/",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "中国无人预警机与有人预警机的主要区别是什么？",
+          "acceptedAnswer": {"@type": "Answer", "text": "中国无人预警机以长航时无人平台搭载预警雷达，取消乘员舱与生命保障系统，换取更长的滞空时间和更低的持续运行成本。"}
+        },
+        {
+          "@type": "Question",
+          "name": "无人预警侦察机一般能持续飞多久？",
+          "acceptedAnswer": {"@type": "Answer", "text": "受平台级别影响较大，太阳能高空型与长航时无人机在特定条件下可达数十小时，常规中空型多在十几至三十小时区间。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0e5c6b;
+  --brand-dark:#083c47;
+  --brand-light:#e6f2f4;
+  --accent:#e07a3f;
+  --accent-soft:#fdf0e6;
+  --ink:#1b2b2f;
+  --muted:#5c6f73;
+  --line:#d7e4e7;
+  --bg:#f5f9fa;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(14,92,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.container{width:min(1180px,92%);margin:0 auto;}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip-link:focus{left:.5rem;top:.5rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-dark);letter-spacing:.5px;}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#2e93a4);
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;color:var(--ink);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#083c47 0%,#0e5c6b 55%,#1b7c8c 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-10%;top:-30%;width:60vw;height:60vw;max-width:720px;max-height:720px;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:1px;}
+.hero .lede{font-size:clamp(1rem,1.5vw,1.12rem);color:#d9eef2;margin:0 0 1.6rem;max-width:46ch;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.hero-badges span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .7rem;border-radius:999px;font-size:.85rem;color:#eaf7f9;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;
+  font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;
+  border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(224,122,63,.35);}
+.btn-primary:hover{background:#cf6a30;color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 18px 44px rgba(0,0,0,.28);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{padding:.55rem .8rem;background:rgba(8,60,71,.75);font-size:.82rem;color:#cfe6ea;}
+
+/* Sections */
+.section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-alt{background:var(--white);}
+.section-head{margin-bottom:1.9rem;max-width:760px;}
+.section-head .eyebrow{
+  display:inline-block;color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand-dark);}
+h3{font-size:clamp(1.05rem,1.6vw,1.2rem);margin:0 0 .5rem;color:var(--brand-dark);}
+.section-head p{color:var(--muted);margin:0;}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(14,92,107,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd7dc;}
+.card p{color:var(--muted);margin:.4rem 0 0;font-size:.95rem;}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:10px;
+  background:var(--brand-light);color:var(--brand);font-weight:800;margin-bottom:.7rem;
+}
+.card figure{margin:0 0 .9rem;border-radius:10px;overflow:hidden;background:var(--brand-light);}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .3s;}
+.card:hover figure img{transform:scale(1.04);}
+
+/* Model table-ish cards */
+.model-card{display:flex;flex-direction:column;gap:.5rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem;}
+.tag{
+  font-size:.78rem;padding:.14rem .55rem;border-radius:999px;
+  background:var(--accent-soft);color:#a8531a;border:1px solid #f3d3bb;
+}
+.meta-row{display:flex;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-top:.3rem;}
+.meta-row b{color:var(--brand-dark);}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{display:flex;flex:1 1 260px;gap:.5rem;}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);}
+.chip-group{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.36rem .85rem;font-size:.85rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-count{font-size:.88rem;color:var(--muted);margin:0 0 1rem;}
+.card.is-hidden{display:none;}
+.empty-note{
+  display:none;padding:1rem 1.2rem;border:1px dashed var(--line);border-radius:12px;
+  color:var(--muted);background:#fff;
+}
+.empty-note.is-visible{display:block;}
+
+/* Tech list */
+.tech-list{display:grid;gap:1rem;}
+.tech-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+}
+.tech-item .dot{
+  width:12px;height:12px;margin-top:.5rem;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 5px var(--accent-soft);
+}
+.tech-item h3{margin:0 0 .3rem;}
+.tech-item p{margin:0;color:var(--muted);font-size:.95rem;}
+
+/* Info / news */
+.news-card{display:flex;flex-direction:column;}
+.news-card time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.news-card h3{margin:.35rem 0 .4rem;}
+.news-card p{margin:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;}
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-size:1.1rem;flex:0 0 auto;}
+.faq details[open] summary::after{content:"－";}
+.faq details p{margin:0 0 .9rem;color:var(--muted);font-size:.95rem;}
+
+/* Interaction bar */
+.interact{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.6rem 1rem;margin-top:1.6rem;box-shadow:0 2px 10px rgba(14,92,107,.05);
+}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink);border-radius:999px;padding:.42rem .9rem;
+  font-size:.9rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand);}
+.act-btn.is-on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act-btn.is-on:hover{color:#fff;}
+.act-btn .count{font-variant-numeric:tabular-nums;}
+.interact-note{font-size:.85rem;color:var(--muted);margin-left:auto;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0e5c6b,#147386);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.3fr auto;gap:1.4rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem;}
+.cta-band p{color:#d5eef2;margin:0;}
+.cta-band .btn-primary{box-shadow:0 8px 20px rgba(0,0,0,.2);}
+
+/* Footer */
+.site-footer{background:#08303a;color:#b9d3d8;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.5px;}
+.site-footer a{color:#b9d3d8;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+.footer-about p{font-size:.9rem;color:#9fc0c6;margin:.6rem 0 0;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#8fb0b7;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;box-shadow:0 10px 28px rgba(0,0,0,.28);
+}
+.toast.is-visible{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(14,92,107,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.is-visible{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* Media queries */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{display:none;width:100%;padding:.4rem 0 .8rem;}
+  .main-nav.is-open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .header-inner{flex-wrap:wrap;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .interact{border-radius:16px;}
+  .interact-note{margin-left:0;}
+  .hero-badges{gap:.35rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="中国无人预警机 首页">
+      <span class="logo-mark" aria-hidden="true">预警</span>
+      中国无人预警机
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#tech" aria-current="true">技术路径</a></li>
+        <li><a href="#models">装备谱系</a></li>
+        <li><a href="#mission">任务能力</a></li>
+        <li><a href="#industry">产业生态</a></li>
+        <li><a href="#news">动态观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>中国无人预警机：长航时空中预警的新范式</h1>
+        <p class="lede">当预警任务从有人平台延伸到无人平台，滞空时间、部署弹性和持续监视成本被重新定义。中国无人预警机正在从平台验证走向系统集成，逐步形成覆盖广域探测、海上值守与灾害应急的能力谱系。</p>
+        <div class="hero-badges">
+          <span>长航时滞空</span>
+          <span>多源雷达融合</span>
+          <span>卫星链路回传</span>
+          <span>模块化载荷</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#models">查看装备谱系</a>
+          <a class="btn btn-ghost" href="#tech">了解技术路径</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1474302770737-173ee21bab63?auto=format&fit=crop&w=1200&q=70" alt="中国无人预警机高空巡航场景示意，机腹下方可见预警雷达整流罩" width="1200" height="900" loading="eager">
+        <figcaption>长航时无人预警平台在万米高空执行广域搜索任务</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="tech">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Technology</span>
+        <h2>无人预警机的四条核心技术路径</h2>
+        <p>空中预警无人机的竞争力并不只取决于雷达功率，而取决于平台、载荷、链路与算法能否在同一套体系里协同。以下四条路径，构成了当前中国无人预警机研发与应用的骨架。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card tech-item">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>平台：长航时与低风险的组合</h3>
+            <p>无人平台取消了乘员舱与生命保障系统，机身结构可以围绕燃油效率与雷达安装位置重新布置。中空长航时构型适合持续值守，高空长航时构型则用于扩大雷达地平线距离。平台设计的关键在于机腹或机背的天线安装面平整度、供电容量与散热能力，这决定了预警载荷能否全天候稳定工作。</p>
+          </div>
+        </article>
+        <article class="card tech-item">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>载荷：从机械扫描到有源相控阵</h3>
+            <p>早期无人预警试验多采用机械扫描雷达验证探测流程，当前主流方案已转向有源相控阵。相控阵可通过波束捷变实现多目标跟踪与区域搜索的快速切换，并支持与任务系统的数据协同。天线罩的气动外形、透波性能与重量控制，是无人预警侦察机载荷集成的三大难点。</p>
+          </div>
+        </article>
+        <article class="card tech-item">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>链路：把探测数据送回指挥端</h3>
+            <p>无人平台本身不下达战术指令，其价值在于把雷达航迹、气象与海面信息可靠回传。卫星中继链路解决了超视距通信问题，视距数据链则承担高带宽实时传输。链路抗干扰、带宽分配与断链续传能力，直接影响无人预警机能否真正融入空情保障体系。</p>
+          </div>
+        </article>
+        <article class="card tech-item">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <h3>算法：从航迹处理到态势生成</h3>
+            <p>预警任务的核心输出是一张可信的空情图。多源数据融合算法需要处理雷达点迹、电子侦察信息与海面目标回波，抑制杂波与虚警。随着机载算力提升，部分识别与威胁评估功能向平台下沉，减少对地面站的实时依赖，这也是无人预警系统区别于传统方案的特征之一。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="models">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Portfolio</span>
+        <h2>无人预警侦察机装备谱系观察</h2>
+        <p>按照任务半径与载荷规模，可以把空中预警无人机大致分为近程战术型、中程区域型与远程战略型三类。下表为公开资料整理的能力观察，可按关键词筛选匹配条目。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="visually-hidden" for="modelSearch" style="position:absolute;left:-9999px;">搜索无人预警机型号</label>
+          <input id="modelSearch" type="search" placeholder="搜索型号、载荷或任务类型，例如：相控阵" autocomplete="off">
+        </div>
+        <div class="chip-group" role="group" aria-label="按类别筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="近程" aria-pressed="false">近程战术</button>
+          <button class="chip" type="button" data-filter="中程" aria-pressed="false">中程区域</button>
+          <button class="chip" type="button" data-filter="远程" aria-pressed="false">远程战略</button>
+          <button class="chip" type="button" data-filter="民用" aria-pressed="false">民用应急</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite">共 6 条观察记录</p>
+
+      <div class="grid grid-3" id="modelGrid">
+        <article class="card model-card" data-cat="近程" data-key="战术中空无人机 相控阵 旅级">
+          <figure><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=70" alt="近程战术无人预警机地面保障与天线检查" width="800" height="500" loading="lazy"></figure>
+          <h3>近程战术型：旅级空情支撑</h3>
+          <p>部署于前沿地域，滞空时间适中，侧重低空与超低空目标补盲。载荷多为小型相控阵，适合配合地面防空单元形成快速空情响应。</p>
+          <div class="tags"><span class="tag">近程</span><span class="tag">低空补盲</span><span class="tag">快速部署</span></div>
+          <div class="meta-row"><span>典型滞空 <b>12–18 小时</b></span><span>载荷 <b>轻型阵列</b></span></div>
+        </article>
+
+        <article class="card model-card" data-cat="中程" data-key="中程区域无人预警机 长航时 海上监视">
+          <figure><img src="https://images.unsplash.com/photo-1524143986875-3b098d78b363?auto=format&fit=crop&w=800&q=70" alt="中程区域无人预警机在海岸线上空执行海上预警监视" width="800" height="500" loading="lazy"></figure>
+          <h3>中程区域型：海天一体监视</h3>
+          <p>兼顾陆上与海面目标探测，机腹天线罩尺寸更大，适合沿海持续值守。卫星链路作为标准配置，可将航迹实时回传至岸基指挥所。</p>
+          <div class="tags"><span class="tag">中程</span><span class="tag">海上监视</span><span class="tag">卫星链路</span></div>
+          <div class="meta-row"><span>典型滞空 <b>20–30 小时</b></span><span>载荷 <b>中型阵列</b></span></div>
+        </article>
+
+        <article class="card model-card" data-cat="远程" data-key="高空长航时 战略预警 无人预警机">
+          <figure><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=70" alt="高空长航时无人预警机在云层之上执行远程空情探测" width="800" height="500" loading="lazy"></figure>
+          <h3>远程战略型：高空广域感知</h3>
+          <p>以高空长航时平台为基础，雷达作用距离与覆盖面积显著提升，能够承担大范围空情预警与早期发现任务，重点解决探测距离与续航的平衡。</p>
+          <div class="tags"><span class="tag">远程</span><span class="tag">高空</span><span class="tag">广域探测</span></div>
+          <div class="meta-row"><span>典型滞空 <b>30 小时以上</b></span><span>载荷 <b>大型阵列</b></span></div>
+        </article>
+
+        <article class="card model-card" data-cat="民用" data-key="应急 灾害 监测 无人预警">
+          <figure><img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=800&q=70" alt="无人预警侦察机用于灾害应急监测与空域态势感知" width="800" height="500" loading="lazy"></figure>
+          <h3>民用应急型：空地一体的灾害侦察</h3>
+          <p>把预警雷达用于山火监测、海冰预警与空域活动搜索，属于无人预警技术的民用延伸。此类平台强调快速起降与多任务切换。</p>
+          <div class="tags"><span class="tag">民用</span><span class="tag">应急</span><span class="tag">多任务</span></div>
+          <div class="meta-row"><span>典型滞空 <b>8–16 小时</b></span><span>载荷 <b>可换装</b></span></div>
+        </article>
+
+        <article class="card model-card" data-cat="中程" data-key="数据链 中继 无人预警机 协同">
+          <figure><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="无人预警机通过数据链与指挥节点协同传输空情数据" width="800" height="500" loading="lazy"></figure>
+          <h3>中继协同型：体系中的信息节点</h3>
+          <p>除预警探测外，该构型还承担空中数据中继职责，把分散的地面单元与海上节点纳入同一张网络，是无人预警机融入体系的重要形态。</p>
+          <div class="tags"><span class="tag">中程</span><span class="tag">数据中继</span><span class="tag">网络节点</span></div>
+          <div class="meta-row"><span>典型滞空 <b>18–24 小时</b></span><span>载荷 <b>雷达+通信</b></span></div>
+        </article>
+
+        <article class="card model-card" data-cat="近程" data-key="试验 验证 无人预警机 载荷">
+          <figure><img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=70" alt="无人预警机载荷测试现场，技术人员调试雷达天线罩" width="800" height="500" loading="lazy"></figure>
+          <h3>技术验证型：为下一代铺路</h3>
+          <p>承担天线罩透波试验、相控阵散热与算法联调等任务，规模不大但工程价值突出。验证平台的每一项改进，都会反馈到后续型号的总体设计中。</p>
+          <div class="tags"><span class="tag">近程</span><span class="tag">试验验证</span><span class="tag">工程迭代</span></div>
+          <div class="meta-row"><span>典型滞空 <b>6–12 小时</b></span><span>载荷 <b>试验件</b></span></div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的型号记录，请尝试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="mission">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Mission</span>
+        <h2>中国无人预警机的典型任务能力</h2>
+        <p>无人预警侦察机的任务边界，由平台滞空、载荷探测与数据链路共同划定。以下四类任务，是目前最具现实意义的方向。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>广域空情预警</h3>
+          <p>在高空建立探测扇区，持续输出低空至中高空目标航迹，为防空体系提供更早的发现时间窗口与更完整的空情图像。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>海面目标监视</h3>
+          <p>利用雷达对海杂波的处理能力，识别海上移动目标并跟踪其航向变化，服务于海上巡检、搜救与渔业管理等多种场景。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>灾害与应急感知</h3>
+          <p>在山火、洪涝与地震等场景中快速升空，对交通中断区域进行空中排查，把现场态势回传给应急指挥端。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>边海防长时值守</h3>
+          <p>以长航时替代频繁起降，对重点空域与海域进行持续监视，降低人力投入与平台运行强度，是无人预警机的优势所在。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="industry">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Industry</span>
+        <h2>从平台到载荷：无人预警机产业生态</h2>
+        <p>无人预警机的研制不是单一企业的任务，而是一条由机体、动力、雷达、通信、软件与测试构成的完整链条。理解这条链条，才能判断产业成熟度。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>总体与机体设计</h3>
+          <p>总体单位负责气动布局、结构设计与系统集成，需要在雷达罩尺寸、机翼展长与起降性能之间取得平衡。机体供应商则围绕复合材料成型与减重工艺展开，直接影响平台续航与任务载荷余量。</p>
+        </article>
+        <article class="card">
+          <h3>雷达与电子载荷</h3>
+          <p>机载预警雷达是有源相控阵技术的集大成者，涉及收发组件、波束控制、信号处理与天线罩透波。国内相关配套已形成较为完整的供应链，为无人化改型提供了坚实基础。</p>
+        </article>
+        <article class="card">
+          <h3>通信与数据链</h3>
+          <p>无人平台对通信的依赖程度高于有人平台。卫星终端、视距数据链与机间组网设备共同保障信息回传，其中抗干扰与带宽调度技术是产业竞争的关键环节。</p>
+        </article>
+        <article class="card">
+          <h3>测试与保障体系</h3>
+          <p>地面联调、半物理仿真与飞行试验构成验证闭环。无人预警机对地面保障设备的要求更强调模块化与快速展开，这与未来部署方式的变化紧密相关。</p>
+        </article>
+      </div>
+
+      <div class="interact" aria-label="互动操作">
+        <button class="act-btn" type="button" id="likeBtn" aria-pressed="false">👍 点赞 <span class="count" id="likeCount">326</span></button>
+        <button class="act-btn" type="button" id="favBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="act-btn" type="button" id="copyBtn">🔗 复制链接</button>
+        <button class="act-btn" type="button" id="shareBtn">📤 分享</button>
+        <span class="interact-note">关注中国无人预警机栏目，获取后续深度解读。</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Watch</span>
+        <h2>无人预警机动态观察</h2>
+        <p>围绕空中预警无人机的试验进展、载荷升级与产业配套，汇总近期值得关注的行业动向。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card news-card">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>新一代有源相控阵完成地面联调</h3>
+          <p>面向无人平台的轻量化阵面通过高低温循环与振动试验，散热设计较上一代有明显改进，为长时间连续开机提供了保障。</p>
+        </article>
+        <article class="card news-card">
+          <time datetime="2026-10-27">2026-10-27</time>
+          <h3>海上监视任务验证持续值守能力</h3>
+          <p>多架次轮换试验表明，无人预警侦察机在海况变化条件下仍可保持稳定跟踪，岸基指挥端获得连续的海面态势图像。</p>
+        </article>
+        <article class="card news-card">
+          <time datetime="2026-09-30">2026-09-30</time>
+          <h3>天线罩透波材料进入批量应用阶段</h3>
+          <p>复合材料国产化程度进一步提升，透波损耗与结构强度之间的折中方案趋于成熟，有助于降低整机载荷设计难度。</p>
+        </article>
+        <article class="card news-card">
+          <time datetime="2026-08-22">2026-08-22</time>
+          <h3>无人预警机数据链组网试验完成</h3>
+          <p>试验验证了多节点信息共享的基本能力，为后续平台之间的协同探测与角色切换积累了工程数据。</p>
+        </article>
+        <article class="card news-card">
+          <time datetime="2026-07-15">2026-07-15</time>
+          <h3>应急监测场景应用进一步拓展</h3>
+          <p>在山区火情排查与水域目标搜寻中，无人预警平台展示了快速升空、广域扫描的作业效率，民用价值获得更多关注。</p>
+        </article>
+        <article class="card news-card">
+          <time datetime="2026-06-08">2026-06-08</time>
+          <h3>机载算力提升推动态势生成前移</h3>
+          <p>部分目标识别与航迹关联功能转移到机上处理后，回传数据量下降，链路带宽压力得到缓解，系统响应更为及时。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于中国无人预警机的常见问题</h2>
+        <p>以下问题覆盖技术路线、任务定位与产业配套，点击即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>中国无人预警机与有人预警机的主要区别是什么？</summary>
+          <p>无人预警机取消了乘员舱与生命保障系统，平台设计更侧重长航时与低运行成本。由于没有机上操作员，其探测数据处理更多依赖机载算法与地面站协同，任务持续性和部署风险也有明显差异。</p>
+        </details>
+        <details>
+          <summary>无人预警侦察机的雷达为什么常安装在机腹或机背？</summary>
+          <p>机腹installation可以获得较干净的地面与海面回波环境，减少机身遮挡；机背安装则更利于对空探测。具体选择取决于任务重心、气动布局与天线罩尺寸的总体权衡。</p>
+        </details>
+        <details>
+          <summary>长航时意味着无人预警机可以完全替代地面雷达吗？</summary>
+          <p>不能简单替代。地面雷达在供电、维护与带宽方面具有优势，无人预警机的价值在于把探测高度和覆盖范围向前延伸，两者更多是互补关系，需要统一的数据融合与指挥调度。</p>
+        </details>
+        <details>
+          <summary>无人预警机的数据链失效会怎样？</summary>
+          <p>成熟的系统通常设计有断链续传与本地缓存机制，平台可按预设航线自主飞行并继续完成任务，恢复链路后补传数据。关键指标是断链期间航迹信息损失的多少。</p>
+        </details>
+        <details>
+          <summary>民用领域中无人预警技术如何落地？</summary>
+          <p>在灾害监测、海上搜救、机场周边空域管理等场景，无人预警平台可以作为机动探测节点，与既有监视手段配合使用，降低临时增补探测能力所需的成本。</p>
+        </details>
+      </div>
+
+      <div class="cta-band" style="margin-top:2.2rem">
+        <div>
+          <h2>持续跟踪无人预警技术演进</h2>
+          <p>我们把平台试验、载荷升级与任务验证的进展整理成可持续更新的观察笔记，帮助读者建立对中国无人预警机的完整认识。</p>
+        </div>
+        <a class="btn btn-primary" href="#top">返回页面顶部</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>中国无人预警机</h4>
+        <p>专注空中预警无人机与无人预警侦察机的技术解析、装备观察与产业动态，以可核验的公开信息为读者提供长期的行业参考。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#tech">技术路径</a></li>
+          <li><a href="#models">装备谱系</a></li>
+          <li><a href="#mission">任务能力</a></li>
+          <li><a href="#industry">产业生态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#news">动态观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题关键词</h4>
+        <ul>
+          <li>中国无人预警机</li>
+          <li>空中预警无人机</li>
+          <li>无人预警侦察机</li>
+          <li>预警雷达载荷</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中国无人预警机 · 技术观察与产业记录</span>
+      <span>页面内容仅供研究与交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '收起' : '菜单';
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          nav.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded','false');
+          toggle.textContent = '菜单';
+        }
+      });
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('modelSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#modelGrid .model-card'));
+  var countEl = document.getElementById('resultCount');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchText = q === '' || key.indexOf(q) !== -1;
+      if(matchCat && matchText){
+        card.classList.remove('is-hidden');
+        visible++;
+      }else{
+        card.classList.add('is-hidden');
+      }
+    });
+    countEl.textContent = '共 ' + visible + ' 条观察记录';
+    emptyNote.classList.toggle('is-visible', visible === 0);
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-visible'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if(likeBtn){
+    likeBtn.addEventListener('click', function(){
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(likeCount.textContent, 10) || 0;
+      if(on){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('is-on');
+        likeCount.textContent = n - 1;
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('is-on');
+        likeCount.textContent = n + 1;
+        showToast('感谢点赞，已记录你的支持');
+      }
+    });
+  }
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favBtn.classList.toggle('is-on', !on);
+      favBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏，方便稍后查看');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          fallbackCopy(url);
+        });
+      }else{
+        fallbackCopy(url);
+      }
+    });
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {
+        title: document.title,
+        text: '中国无人预警机技术观察：平台、雷达与任务能力',
+        url: window.location.href
+      };
+      if(navigator.share){
+        navigator.share(data).then(function(){
+          showToast('已调起系统分享');
+        }).catch(function(){ });
+      }else{
+        showToast('已准备好分享内容，可复制链接发送给好友');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('is-visible', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

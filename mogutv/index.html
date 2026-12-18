@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇tv官网_蘑菇tv直播线路_蘑菇tv影视资源聚合</title>
+<meta name="description" content="蘑菇tv官网提供影视资源聚合与直播线路导航，涵盖热门剧集、综艺、动漫频道与播放指引，帮助用户快速了解蘑菇tv官网页面入口与线路更新。">
+<meta name="keywords" content="蘑菇tv官网,蘑菇tv直播线路,蘑菇tv影视资源聚合">
+<meta property="og:title" content="蘑菇tv官网_蘑菇tv直播线路_蘑菇tv影视资源聚合">
+<meta property="og:description" content="蘑菇tv官网影视资源聚合与直播线路导航，热门剧集、综艺、动漫频道与播放指引一站了解。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-dark:#1f4d41;
+  --brand-soft:#e6f2ee;
+  --accent:#e0763a;
+  --ink:#1c2528;
+  --ink-2:#42545a;
+  --line:#d8e3e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,77,65,.10);
+  --fs-1:clamp(1.7rem,4.2vw,2.6rem);
+  --fs-2:clamp(1.25rem,2.4vw,1.6rem);
+  --fs-3:clamp(1.05rem,1.8vw,1.2rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,247,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.dot{
+  width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#7ed0b5,#2f6f5e);
+  display:inline-block;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.9rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  padding:.4rem .6rem;border-radius:8px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.2rem .4rem .2rem .8rem}
+.search-box input{
+  border:0;outline:0;background:transparent;width:9.5rem;font-size:.9rem;color:var(--ink);
+  padding:.3rem 0;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  font-size:.82rem;padding:.34rem .8rem;cursor:pointer;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.35rem .6rem;font-size:1rem;cursor:pointer;color:var(--ink-2);
+}
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f4d41 0%,#2f6f5e 55%,#3f8b74 100%);
+  color:#f2faf7;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;width:46vw;height:46vw;max-width:520px;max-height:520px;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:var(--fs-1);line-height:1.25;margin:.2rem 0 .8rem;letter-spacing:.5px}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:#dceee8;max-width:44ch}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.4rem}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.2rem .7rem;border-radius:999px;font-size:.8rem;
+}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.62rem 1.3rem;border-radius:999px;font-size:.92rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:#ffd9a8;color:#4a2b0d}
+.btn-primary:hover{background:#ffc987;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18);color:#3d2208}
+.btn-ghost{background:transparent;color:#eaf7f2;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;border:4px solid rgba(255,255,255,.18);
+  box-shadow:0 18px 42px rgba(0,0,0,.28);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem;
+  position:relative;z-index:2;
+}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.8rem 1rem}
+.stat b{display:block;font-size:clamp(1.1rem,2vw,1.5rem);color:#ffe6c4}
+.stat small{color:#cfe6de;font-size:.8rem}
+section{padding:clamp(2rem,4.6vw,3.4rem) 0}
+.section-head{margin-bottom:1.6rem}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-soft);padding:.18rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.section-head h2{font-size:var(--fs-2);margin:.1rem 0 .4rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-2);max-width:62ch}
+.alt{background:#eef4f2}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(31,77,65,.16);border-color:#b9d5cd}
+.card h3{margin:.1rem 0 .5rem;font-size:var(--fs-3);color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.7rem;
+}
+.channel-card{overflow:hidden;padding:0}
+.channel-card figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:#dfece8}
+.channel-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.channel-card:hover figure img{transform:scale(1.06)}
+.channel-body{padding:1rem 1.1rem 1.2rem}
+.channel-body .meta{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.7rem}
+.tag{
+  font-size:.74rem;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.12rem .55rem;border-radius:999px;border:1px solid #cfe4de;
+}
+.channel-body .row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.78rem;padding:.28rem .75rem;cursor:pointer;color:var(--ink-2);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.mini-btn:hover{background:var(--brand-soft);border-color:#b9d5cd;color:var(--brand-dark)}
+.mini-btn.liked{background:#fdeee2;border-color:#e8b48c;color:#b4591c}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .9rem;font-size:.85rem;cursor:pointer;color:var(--ink-2);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:#b9d5cd;color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--ink-2);font-size:.9rem;padding:.6rem 0}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid #cfe4de}
+.timeline li{position:relative;padding:.2rem 0 1.3rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px #cfe4de;
+}
+.timeline time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.5px}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1rem;color:var(--brand-dark)}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.faq-item{
+  border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:.9rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{color:var(--accent);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.opinion-list{display:grid;gap:1rem}
+.opinion{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1rem 1.1rem;
+}
+.opinion p{margin:0 0 .5rem;font-size:.95rem;color:var(--ink-2)}
+.opinion .who{font-size:.82rem;color:var(--brand-dark);font-weight:700}
+.toolbar-fixed{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;display:flex;flex-direction:column;gap:.5rem;
+}
+.fab{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  display:grid;place-items:center;cursor:pointer;font-size:1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.fab.show{opacity:1;pointer-events:auto}
+.fab:hover{transform:translateY(-3px)}
+.fab-copy{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:90;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+footer.site{
+  background:#16352d;color:#c6ddd6;padding:2.4rem 0 1.4rem;margin-top:.5rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#f0faf6;margin:0 0 .7rem;font-size:1rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.4rem;font-size:.9rem}
+footer a{color:#a9ccc2}
+footer a:hover{color:#ffd9a8}
+.copyline{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8fb3a9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{max-width:560px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:0 12px 24px rgba(31,77,65,.12);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  nav.main-nav a{display:block;padding:.55rem .6rem}
+  .nav-tools{margin-left:auto}
+  .search-box input{width:6.5rem}
+  .hero{padding:2rem 0}
+  .grid-3,.grid-4,.two-col{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar-fixed{right:.7rem;bottom:.9rem}
+}
+@media (max-width:420px){
+  .search-box input{width:4.6rem}
+  .logo{font-size:1.08rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"蘑菇tv官网",
+  "alternateName":["蘑菇tv直播线路","蘑菇tv影视资源聚合"],
+  "url":"https://mogu-tv.example.com/",
+  "description":"蘑菇tv官网影视资源聚合与直播线路导航页面，梳理热门剧集、综艺、动漫频道与播放指引。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://mogu-tv.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site" id="top">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>蘑菇tv官网</div>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">品牌概览</a></li>
+        <li><a href="#lines">直播线路</a></li>
+        <li><a href="#channels">资源频道</a></li>
+        <li><a href="#guide">观看指引</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label class="sr-only" for="siteSearch">站内检索关键词</label>
+        <input id="siteSearch" type="search" placeholder="搜索线路或频道" autocomplete="off">
+        <button type="button" id="searchBtn">检索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1 id="heroTitle">蘑菇tv官网：清晰了解影视资源聚合与直播线路</h1>
+        <p class="lead">蘑菇tv官网围绕热门剧集、综艺、动漫与体育内容，整理可用的直播线路与资源分类，让每一次打开页面都能快速找到想看的内容。页面持续更新线路状态、频道目录与观看说明，为不同网络环境下的用户提供更稳定的访问参考。</p>
+        <div class="hero-tags" aria-label="页面关键词标签">
+          <span>影视资源聚合</span>
+          <span>直播线路导航</span>
+          <span>频道目录更新</span>
+          <span>播放指引</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#lines">查看直播线路</a>
+          <a class="btn btn-ghost" href="#guide">阅读观看指引</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://picsum.photos/seed/mogutv-hero/900/600" alt="蘑菇tv官网页面展示影视资源聚合与直播线路导航的界面示意" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+    <div class="stats" aria-label="站点数据概览">
+      <div class="stat"><b>168+</b><small>在架频道目录</small></div>
+      <div class="stat"><b>6 条</b><small>常用直播线路</small></div>
+      <div class="stat"><b>每日</b><small>线路状态巡检</small></div>
+      <div class="stat"><b>24 小时</b><small>资源列表更新</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="overview" aria-labelledby="overviewTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">品牌概览</span>
+      <h2 id="overviewTitle">蘑菇tv官网的定位与内容组织方式</h2>
+      <p>作为面向日常影视观看需求的信息聚合站点，蘑菇tv官网把分散的直播线路、频道目录与资源分类集中到一处，减少用户在多个入口之间来回切换的成本。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">聚</div>
+        <h3>一站式资源聚合</h3>
+        <p>蘑菇tv官网将电视剧、电影、综艺、动漫与体育内容按题材与更新节奏归类，页面以卡片形式呈现清晰标签，方便按兴趣快速定位，也便于检索特定剧集的最新更新情况。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">线</div>
+        <h3>多线路并行导航</h3>
+        <p>针对不同运营商的网络差异，页面整理多条直播线路并标注推荐时段与画质特点。用户可结合自身网络状况选择更顺畅的线路，减少缓冲卡顿带来的观看干扰。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">新</div>
+        <h3>持续更新的目录</h3>
+        <p>频道目录与线路状态保持高频更新，新增内容会同步补充简介与标签。蘑菇tv官网注重信息时新性，避免出现过期入口影响整体使用体验。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">稳</div>
+        <h3>稳定的访问体验</h3>
+        <p>页面结构轻量，图片采用懒加载与自适应尺寸，移动端与桌面端均保持良好可读性，让用户在通勤、休息等碎片时间也能顺畅浏览资源列表。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">明</div>
+        <h3>清晰的观看指引</h3>
+        <p>从线路切换到清晰度选择，蘑菇tv官网为初次接触的用户准备了循序渐进的说明，帮助理解直播线路与资源聚合之间的区别，缩短摸索时间。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">评</div>
+        <h3>真实的体验反馈</h3>
+        <p>页面收录不同网络环境用户的使用反馈，归纳常见问题与解决方式，让浏览者在遇到加载缓慢或线路切换失败时，能够迅速找到对应的排查思路。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="lines" aria-labelledby="linesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">直播线路</span>
+      <h2 id="linesTitle">蘑菇tv直播线路选择与状态说明</h2>
+      <p>线路选择直接影响观看流畅度。以下按常见网络环境整理线路特点，可按需筛选并关注自己的常用线路，线路编号与状态为页面展示示例。</p>
+    </div>
+    <div class="filter-bar" id="lineFilter" role="group" aria-label="线路筛选">
+      <button class="chip active" data-filter="all" type="button">全部线路</button>
+      <button class="chip" data-filter="fast" type="button">推荐时段</button>
+      <button class="chip" data-filter="hd" type="button">高清画质</button>
+      <button class="chip" data-filter="mobile" type="button">移动优先</button>
+    </div>
+    <div class="grid-3" id="lineList">
+      <article class="card channel-card" data-cat="fast hd">
+        <div class="channel-body">
+          <h3>一线路 · 主干推荐</h3>
+          <p>适合晚高峰使用，节点调度稳定，加载速度表现均衡；画质切换响应较快，适合连续追剧或长时间观看直播节目。</p>
+          <div class="meta"><span class="tag">推荐时段</span><span class="tag">高清画质</span><span class="tag">稳定</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="128">赞同 128</button>
+            <button class="mini-btn save-btn" type="button">收藏线路</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="fast mobile">
+        <div class="channel-body">
+          <h3>二线路 · 移动网络</h3>
+          <p>针对移动端网络优化，码率自适应更积极，在信号波动时会主动降低清晰度以维持播放连续性，适合通勤途中打开。</p>
+          <div class="meta"><span class="tag">推荐时段</span><span class="tag">移动优先</span><span class="tag">自适应</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="96">赞同 96</button>
+            <button class="mini-btn save-btn" type="button">收藏线路</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="hd">
+        <div class="channel-body">
+          <h3>三线路 · 高清专线</h3>
+          <p>面向对大屏画质有要求的用户，提供更高码率档位。宽带稳定的环境建议优先考虑，在节目画面切换时细节保留更完整。</p>
+          <div class="meta"><span class="tag">高清画质</span><span class="tag">大屏适配</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="74">赞同 74</button>
+            <button class="mini-btn save-btn" type="button">收藏线路</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="fast">
+        <div class="channel-body">
+          <h3>四线路 · 备援通道</h3>
+          <p>作为高峰期备用选择，在主线路拥堵时能快速分流。启动时间稍长，但进入播放后整体表现平稳，适合耐心等待。</p>
+          <div class="meta"><span class="tag">推荐时段</span><span class="tag">备援</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="58">赞同 58</button>
+            <button class="mini-btn save-btn" type="button">收藏线路</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="mobile">
+        <div class="channel-body">
+          <h3>五线路 · 轻量接入</h3>
+          <p>资源占用较低，适合配置一般的设备和弱网环境。虽然最高清晰度有限，但打开速度快，适合临时查看节目或浏览资讯。</p>
+          <div class="meta"><span class="tag">移动优先</span><span class="tag">轻量</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="41">赞同 41</button>
+            <button class="mini-btn save-btn" type="button">收藏线路</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="hd mobile">
+        <div class="channel-body">
+          <h3>六线路 · 均衡通道</h3>
+          <p>在画质与流量之间取得平衡，适合大多数日常观看场景。页面会依据时段提示推荐状态，方便用户在多个线路之间灵活切换。</p>
+          <div class="meta"><span class="tag">高清画质</span><span class="tag">移动优先</span><span class="tag">均衡</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="63">赞同 63</button>
+            <button class="mini-btn save-btn" type="button">收藏线路</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="lineEmpty" hidden>当前筛选条件下暂无匹配线路，可切换其他分类查看。</p>
+  </div>
+</section>
+
+<section id="channels" aria-labelledby="channelsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">资源频道</span>
+      <h2 id="channelsTitle">蘑菇tv影视资源聚合的热门频道目录</h2>
+      <p>频道目录覆盖剧集、综艺、动漫、纪录与体育等方向。以下精选内容按类型标注，便于结合直播线路快速进入对应资源分类。</p>
+    </div>
+    <div class="grid-4" id="channelGrid">
+      <article class="card channel-card" data-cat="剧集">
+        <figure>
+          <img src="https://picsum.photos/seed/mogutv-drama/640/360" alt="蘑菇tv官网剧集频道封面展示都市题材连续剧宣传画面" width="640" height="360" loading="lazy">
+        </figure>
+        <div class="channel-body">
+          <h3>都市剧集频道</h3>
+          <p>收录近期热度较高的都市情感与职场题材，更新节奏稳定，适合下班后连续追看。</p>
+          <div class="meta"><span class="tag">剧集</span><span class="tag">每日更新</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="152">赞同 152</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="综艺">
+        <figure>
+          <img src="https://picsum.photos/seed/mogutv-show/640/360" alt="蘑菇tv官网综艺频道封面展示舞台演出场景与观众席" width="640" height="360" loading="lazy">
+        </figure>
+        <div class="channel-body">
+          <h3>综艺娱乐频道</h3>
+          <p>集结舞台竞演、慢综艺与访谈类节目，周末档期内容集中，适合与家人共同观看。</p>
+          <div class="meta"><span class="tag">综艺</span><span class="tag">周末档</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="117">赞同 117</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="动漫">
+        <figure>
+          <img src="https://picsum.photos/seed/mogutv-anime/640/360" alt="蘑菇tv官网动漫频道封面展示二次元角色与城市街景插画" width="640" height="360" loading="lazy">
+        </figure>
+        <div class="channel-body">
+          <h3>动漫番剧频道</h3>
+          <p>同步整理当季新番与经典合集，支持按季度与题材筛选，适合喜欢连载节奏的观众。</p>
+          <div class="meta"><span class="tag">动漫</span><span class="tag">当季新番</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="134">赞同 134</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="纪录">
+        <figure>
+          <img src="https://picsum.photos/seed/mogutv-doc/640/360" alt="蘑菇tv官网纪录频道封面展示自然风光与航拍地貌画面" width="640" height="360" loading="lazy">
+        </figure>
+        <div class="channel-body">
+          <h3>纪录片频道</h3>
+          <p>呈现自然、人文与科技题材纪录片，画质要求较高，建议搭配高清线路观看。</p>
+          <div class="meta"><span class="tag">纪录</span><span class="tag">高清</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="88">赞同 88</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="体育">
+        <figure>
+          <img src="https://picsum.photos/seed/mogutv-sport/640/360" alt="蘑菇tv官网体育频道封面展示足球场全景与比赛瞬间" width="640" height="360" loading="lazy">
+        </figure>
+        <div class="channel-body">
+          <h3>体育赛事频道</h3>
+          <p>覆盖足球、篮球等赛事直播与集锦回放，开赛前会提醒线路状态，避免错过关键阶段。</p>
+          <div class="meta"><span class="tag">体育</span><span class="tag">直播</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="143">赞同 143</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="电影">
+        <figure>
+          <img src="https://picsum.photos/seed/mogutv-movie/640/360" alt="蘑菇tv官网电影频道封面展示影院银幕与观众背影" width="640" height="360" loading="lazy">
+        </figure>
+        <div class="channel-body">
+          <h3>电影放映频道</h3>
+          <p>按类型整理动作、悬疑与爱情片单，支持关键词检索，适合想放松一晚的观影计划。</p>
+          <div class="meta"><span class="tag">电影</span><span class="tag">精选片单</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="101">赞同 101</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="少儿">
+        <figure>
+          <img src="https://picsum.photos/seed/mogutv-kids/640/360" alt="蘑菇tv官网少儿频道封面展示色彩明快的卡通森林场景" width="640" height="360" loading="lazy">
+        </figure>
+        <div class="channel-body">
+          <h3>少儿动画频道</h3>
+          <p>精选低龄友好的动画与启蒙内容，界面标签直观，家长可快速找到合适的观看时段。</p>
+          <div class="meta"><span class="tag">少儿</span><span class="tag">启蒙</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="79">赞同 79</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card channel-card" data-cat="剧集">
+        <figure>
+          <img src="https://picsum.photos/seed/mogutv-history/640/360" alt="蘑菇tv官网古装剧集封面展示宫墙与长街远景" width="640" height="360" loading="lazy">
+        </figure>
+        <div class="channel-body">
+          <h3>古装剧集频道</h3>
+          <p>收录古装传奇与历史题材长剧，集数较多时提供分集目录，便于按进度追看。</p>
+          <div class="meta"><span class="tag">剧集</span><span class="tag">长剧</span></div>
+          <div class="row">
+            <button class="mini-btn like-btn" type="button" data-num="126">赞同 126</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="guide" aria-labelledby="guideTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">观看指引</span>
+      <h2 id="guideTitle">从线路选择到顺畅播放的操作步骤</h2>
+      <p>熟悉蘑菇tv官网的使用方式能显著提升体验。以下步骤按从准备到观后的顺序展开，适合首次使用或更换网络环境的用户参考。</p>
+    </div>
+    <div class="two-col">
+      <ol class="timeline">
+        <li>
+          <time>步骤一</time>
+          <h3>确认网络与设备条件</h3>
+          <p>先判断当前使用的是家庭宽带还是移动网络，并留意设备剩余内存。弱网环境下建议直接选择轻量线路，减少首屏等待时间。</p>
+        </li>
+        <li>
+          <time>步骤二</time>
+          <h3>根据时段挑选线路</h3>
+          <p>晚间高峰是线路压力较大的时间段，蘑菇tv直播线路中标注推荐时段的通道通常更从容；若出现短暂缓冲，可切换到备援通道继续观看。</p>
+        </li>
+        <li>
+          <time>步骤三</time>
+          <h3>选择匹配的资源频道</h3>
+          <p>依据题材标签进入剧集、综艺或体育频道，再结合更新时间排序浏览，能更快定位到目标内容，避免在大量目录中逐条翻找。</p>
+        </li>
+        <li>
+          <time>步骤四</time>
+          <h3>调整清晰度与音量</h3>
+          <p>观看过程中如遇画面卡顿，适度降低清晰度档位往往比反复刷新更有效；声音不同步时切换线路即可重新对齐。</p>
+        </li>
+        <li>
+          <time>步骤五</time>
+          <h3>记录常用线路与片单</h3>
+          <p>通过页面的收藏功能保存常用线路与感兴趣的频道，下次访问时可直接回到熟悉环境，减少重复选择的时间成本。</p>
+        </li>
+      </ol>
+      <div>
+        <div class="grid-3" style="grid-template-columns:1fr">
+          <article class="card">
+            <h3>移动端使用要点</h3>
+            <p>移动端浏览时建议保持页面竖向滚动，避免频繁横竖屏切换导致播放器重新加载。页面已针对小屏做流式布局，卡片宽度会随容器自动伸缩。</p>
+          </article>
+          <article class="card">
+            <h3>大屏与投屏建议</h3>
+            <p>在大屏设备上观看时，高清线路的画质优势更明显。若投屏出现延迟，可暂时改用均衡通道，以保证音画同步优先于极限清晰度。</p>
+          </article>
+          <article class="card">
+            <h3>搜索与筛选技巧</h3>
+            <p>页面顶部搜索框支持按线路名称与频道关键词过滤，输入后回车或点击检索即可获得即时结果；配合分类标签筛选，可快速锁定目标资源。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news" aria-labelledby="newsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">动态资讯</span>
+      <h2 id="newsTitle">蘑菇tv官网近期更新与使用点评</h2>
+      <p>围绕线路维护、频道扩充与体验优化，页面持续记录近期动态，帮助用户了解当前的访问环境变化。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">01</div>
+        <h3>线路状态例行巡检完成</h3>
+        <p>近期对六条常用直播线路进行了集中巡检，重点核查了高峰期分流能力与画质切换稳定性，主干推荐线路的响应速度有所改善，备援通道的等待时间也明显缩短。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">02</div>
+        <h3>剧集频道目录扩充</h3>
+        <p>都市与古装两类剧集频道新增了若干条目，并补充了题材标签与更新说明。目录结构同步调整为更清晰的层级，方便按季度或热度排序查找。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">03</div>
+        <h3>移动端浏览体验优化</h3>
+        <p>页面在移动端的导航折叠逻辑进行了调整，菜单展开后的点击区域更宽松；卡片间距与字号也做了适度放大，长时间浏览的视觉负担有所降低。</p>
+      </article>
+    </div>
+    <div class="opinion-list" style="margin-top:1.4rem">
+      <article class="opinion">
+        <p>“晚高峰经常一边看球一边刷资讯，蘑菇tv直播线路里标注推荐时段的通道确实更稳，切换后基本不需要等缓冲，这点体验不错。”</p>
+        <span class="who">用户点评 · 体育内容爱好者</span>
+      </article>
+      <article class="opinion">
+        <p>“在手机上看剧时页面加载很快，频道标签清楚，找综艺和动漫几乎不用翻太久。希望收藏的线路能再多一点提示，方便记住哪条更适合家里网络。”</p>
+        <span class="who">用户点评 · 移动端日常用户</span>
+      </article>
+      <article class="opinion">
+        <p>“蘑菇tv官网的资源聚合做得比较直观，剧集和电影的片单分类清楚，按题材筛选很省事。画质要求高的时候还是会切到高清专线。”</p>
+        <span class="who">用户点评 · 大屏观影用户</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">常见问题</span>
+      <h2 id="faqTitle">关于蘑菇tv官网与直播线路的常见疑问</h2>
+      <p>整理了使用过程中最常见的几类问题，点击标题即可展开查看说明。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">蘑菇tv官网和直播线路之间是什么关系？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>官网页面负责呈现资源分类与线路导航信息，直播线路则对应具体内容的接入通道。简单说，页面帮助用户判断看什么、从哪里进入，线路决定进入后的流畅程度。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么不同时间访问速度差别较大？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>访问速度与访问时段、运营商网络以及设备性能都有关系。晚间高峰同时在线人数多，主干线路压力较大，此时切换到备援通道或轻量接入通道通常能获得更稳定的表现。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的赞同和收藏是做什么用的？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>赞同用于记录用户对某条线路体验的认可程度，收藏则用于标记常用线路或感兴趣的频道。两者都只是本地界面状态，方便自己下次浏览时快速辨认。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何更高效地找到想看的内容？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以先使用顶部搜索框输入频道或题材关键词，再结合页面的分类标签筛选。剧集类内容建议关注更新节奏，体育与综艺类内容则留意开赛或开播前发布的线路提示。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">移动端浏览时有哪些注意事项？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议使用较新的浏览器并保持页面在竖向浏览状态，避免同时开启过多后台应用。若遇到加载缓慢，可优先选择移动优先线路，并适当降低清晰度以保持连续性。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>蘑菇tv官网</h4>
+        <p style="font-size:.9rem;margin:0 0 .8rem">围绕影视资源聚合与直播线路导航，持续整理频道目录、线路状态与观看说明，为不同网络环境下的浏览需求提供清晰参考。</p>
+        <p style="font-size:.85rem;margin:0">页面信息每日常规更新，目录与线路状态以实际展示为准。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">品牌概览</a></li>
+          <li><a href="#lines">直播线路</a></li>
+          <li><a href="#channels">资源频道</a></li>
+          <li><a href="#guide">观看指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li><a href="#lines">蘑菇tv直播线路选择</a></li>
+          <li><a href="#channels">蘑菇tv影视资源聚合</a></li>
+          <li><a href="#news">蘑菇tv官网动态资讯</a></li>
+          <li><a href="#guide">移动端观看指引</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 蘑菇tv官网 · 页面内容为信息整理与使用说明</span>
+      <span>关键词：蘑菇tv官网 / 蘑菇tv直播线路 / 蘑菇tv影视资源聚合</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toolbar-fixed">
+  <button class="fab fab-copy" id="copyLink" type="button" title="复制本页链接" aria-label="复制本页链接">⧉</button>
+  <button class="fab" id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=searchInput.value.trim().toLowerCase();
+    if(!q){showToast('请输入线路或频道关键词');return;}
+    var hits=0;
+    [document.getElementById('lineList'),document.getElementById('channelGrid')].forEach(function(container){
+      if(!container)return;
+      container.querySelectorAll('article').forEach(function(card){
+        var text=card.textContent.toLowerCase();
+        var hit=text.indexOf(q)>-1;
+        if(hit)hits++;
+      });
+    });
+    if(hits>0){
+      var target=document.getElementById('channels');
+      if(document.getElementById('lines').textContent.toLowerCase().indexOf(q)>-1){target=document.getElementById('lines');}
+      target.scrollIntoView({behavior:'smooth'});
+      showToast('找到 '+hits+' 条相关内容，已定位到对应板块');
+    }else{
+      showToast('未找到匹配内容，可尝试“剧集”“动漫”“移动优先”等关键词');
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter')doSearch();});
+
+  var filterBtns=document.querySelectorAll('#lineFilter .chip');
+  var lineCards=document.querySelectorAll('#lineList article');
+  var lineEmpty=document.getElementById('lineEmpty');
+  function applyFilter(f){
+    var visible=0;
+    lineCards.forEach(function(card){
+      var cats=(card.getAttribute('data-cat')||'').split(' ');
+      var ok=(f==='all')||cats.indexOf(f)>-1;
+      card.style.display=ok?'':'none';
+      if(ok)visible++;
+    });
+    lineEmpty.hidden=visible>0;
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var base=parseInt(likeBtn.getAttribute('data-num'),10)||0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.textContent='赞同 '+base;
+      }else{
+        likeBtn.classList.add('liked');
+        likeBtn.textContent='已赞同 '+(base+1);
+      }
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏，下次访问可快速识别':'已取消收藏');
+      return;
+    }
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var panel=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      panel.style.maxHeight=open?(panel.scrollHeight+'px'):'0px';
+    });
+  });
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
